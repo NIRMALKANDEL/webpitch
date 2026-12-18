@@ -18,9 +18,28 @@ export type Demo = {
    * so the demo bar (Exit demo, other demos, WhatsApp) stays available.
    */
   embedUrl?: string;
+  /** A real website built for a real person (not a fictional demo). Shown first and labelled "Real website". */
+  real?: boolean;
 };
 
 export const demos: Demo[] = [
+  {
+    slug: "commonplace-book",
+    industry: "personal-brands",
+    brand: "The Commonplace Book",
+    city: "Indore",
+    country: "India",
+    summary: "A real, live poetry and stories site built for published poet Vandana Basnet, with falling pressed petals, a hand-drawn ink title, a 3D bookshelf of her writing and a private writing desk she posts from.",
+    tier: "Signature",
+    tags: ["3D bookshelf", "Private writing desk", "Dark mode"],
+    sections: ["Petal hero", "What I write", "Bookshelf", "Published book", "Featured pieces", "Journal postcards", "About", "Contact"],
+    palette: ["#E8DDF0", "#F7DCCB", "#2A2A4A", "#FBF6EF"],
+    fonts: "Dancing Script & Courier Prime",
+    image: "/previews/commonplace-book.jpg",
+    imageAlt: "The Commonplace Book poetry site with a lavender and peach hero and falling petals",
+    embedUrl: "https://thecommonplacebook.in/",
+    real: true,
+  },
   {
     slug: "restaurant",
     industry: "restaurants",

@@ -38,10 +38,11 @@ regenerate them (or edit the text in any image editor) so link previews stay acc
 
 ## Live demos
 
-All demo businesses are fictional and set in India.
+All demo businesses are fictional and set in India, except The Commonplace Book, a real live site.
 
 | Demo | Industry (city) | Highlights |
 |---|---|---|
+| [The Commonplace Book](https://thecommonplacebook.in/) (real site) | personal-brands (Indore) | 3D bookshelf, Private writing desk, Dark mode |
 | [Tamarind & Smoke](/demos/restaurant) | restaurants (Indore) | 4K video hero, WhatsApp cart, Table booking |
 | [Velvet Rooms](/demos/salon) | salons (Indore) | 3-step booking, Price tabs, Offers |
 | [Brightloop](https://creativewebsite-ten.vercel.app/) (own site) | agencies (Indore) | Animated reels hero, Swipeable reels, Discovery call |

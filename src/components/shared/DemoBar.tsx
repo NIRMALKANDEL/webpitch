@@ -134,7 +134,7 @@ export function DemoBar({ slug }: { slug: string }) {
             className="pointer-events-auto relative flex max-w-full items-center gap-1 rounded-full border border-white/15 bg-neutral-950/80 p-1.5 shadow-2xl backdrop-blur-md"
           >
             <span className="hidden rounded-full bg-white/10 px-3 py-1.5 text-[11px] font-semibold tracking-wide text-white/80 lg:inline">
-              Demo concept
+              {demo.real ? "Real website" : "Demo concept"}
             </span>
             <Link href="/demos" className={`${pill} bg-white/10 font-semibold`} aria-label="Exit demo and see all demos">
               <LogOut className="size-4 rotate-180" aria-hidden />

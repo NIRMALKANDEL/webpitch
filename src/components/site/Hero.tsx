@@ -32,6 +32,7 @@ const who: Record<string, string> = {
   portfolio: "creators",
   "energy-drink": "product brands",
   brightloop: "agencies",
+  "commonplace-book": "writers & poets",
 };
 
 export function Hero() {
@@ -107,7 +108,7 @@ export function Hero() {
               </AnimatePresence>
             </div>
             <span className="absolute inset-x-2 bottom-2 flex items-center gap-2 rounded-full bg-black/70 py-1.5 pr-1.5 pl-3.5 text-sm text-white backdrop-blur">
-              <span className="text-white/70">Live demo</span>
+              <span className="text-white/70">{demo.real ? "Real website" : "Live demo"}</span>
               <span className="min-w-0 flex-1 truncate font-semibold">{demo.brand}</span>
               <span className="grid size-7 shrink-0 place-items-center rounded-full bg-volt text-[#0b0b0f]">
                 <ArrowUpRight className="size-4" aria-hidden />

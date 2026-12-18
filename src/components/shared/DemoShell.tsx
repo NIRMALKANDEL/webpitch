@@ -53,8 +53,8 @@ export function SampleTag({ className = "" }: { className?: string }) {
 export const demoMetadata = (slug: string) => {
   const demo = demoBySlug(slug)!;
   return {
-    title: `${demo.brand} — demo website`,
-    description: `${demo.summary} A concept website by ${site.brandName}.`,
+    title: `${demo.brand} — ${demo.real ? "real website" : "demo website"}`,
+    description: `${demo.summary} ${demo.real ? "A real website" : "A concept website"} by ${site.brandName}.`,
     // Fictional businesses must never appear in search results.
     robots: { index: false, follow: false },
   };

@@ -108,7 +108,7 @@ async function IndustryPageBody({ params }: { params: PageProps<"/industries/[sl
                   </BrowserFrame>
                 </Link>
                 <div>
-                  <p className="text-sm text-ink-3">{d.city}, {d.country} · {d.tier} demo</p>
+                  <p className="text-sm text-ink-3">{d.city}, {d.country} · {d.real ? "Real website" : `${d.tier} demo`}</p>
                   <h3 className="mt-1 font-display text-3xl font-semibold">{d.brand}</h3>
                   <p className="mt-3 leading-relaxed text-ink-2">{d.summary}</p>
                   <p className="mt-5 text-sm font-semibold">What&apos;s inside</p>

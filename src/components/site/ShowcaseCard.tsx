@@ -73,7 +73,7 @@ export function ShowcaseCard({ demo, label, priority = false, wide = false }: { 
               <span className="absolute inset-0 animate-ping rounded-full bg-volt" />
               <span className="relative size-1.5 rounded-full bg-volt" />
             </span>
-            Live demo
+            {demo.real ? "Real website" : "Live demo"}
           </span>
           <span className="absolute right-3 bottom-3 grid size-11 translate-y-2 place-items-center rounded-full bg-volt text-[#0b0b0f] opacity-0 shadow-lg transition duration-300 group-hover:translate-y-0 group-hover:opacity-100">
             <ArrowUpRight className="size-5" aria-hidden />
