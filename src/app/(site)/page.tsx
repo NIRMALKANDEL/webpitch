@@ -14,6 +14,7 @@ import { Process } from "@/components/site/Process";
 import { Testimonials } from "@/components/site/Testimonials";
 import { homeFaq } from "@/data/faq";
 import { customApp, finePrint } from "@/data/pricing";
+import { demosForIndustry } from "@/data/demos";
 import { industries } from "@/data/industries";
 import { site } from "@/data/site";
 import { faqSchema } from "@/lib/schema";
@@ -59,7 +60,8 @@ export default function HomePage() {
           }
         />
         <div className="no-scrollbar -mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-5 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3">
-          {industries.map((i) => (
+          {/* Real client websites first, then the concept demos in their usual order. */}
+          {[...industries].sort((a, b) => Number(!!demosForIndustry(b.slug)[0]?.real) - Number(!!demosForIndustry(a.slug)[0]?.real)).map((i) => (
             <div key={i.slug} className="w-[80%] shrink-0 snap-center sm:w-auto">
               <IndustryCard industry={i} />
             </div>
